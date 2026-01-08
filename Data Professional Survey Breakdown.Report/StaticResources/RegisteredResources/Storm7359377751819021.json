@@ -1,0 +1,17 @@
+{
+  "name": "Storm",
+  "dataColors": [
+    "#919198",
+    "#2BB7AD",
+    "#7DA7BB",
+    "#4AB0F8",
+    "#03315F",
+    "#1CF8F4",
+    "#0456EA",
+    "#0B31A5"
+  ],
+  "tableAccent": "#8BC7F7",
+  "maximum": "#8BC7F7",
+  "center": "#0B31A5",
+  "minimum": "#D2D3D5"
+}

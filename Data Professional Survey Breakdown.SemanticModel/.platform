@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Data Professional Survey Breakdown"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "dfcec9f4-9f38-4b45-8a8d-53602d6f3660"
+  }
+}

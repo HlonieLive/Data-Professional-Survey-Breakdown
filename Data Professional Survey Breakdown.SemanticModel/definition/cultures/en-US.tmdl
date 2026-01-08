@@ -1,0 +1,53 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "data_professional_survey.q5__favorite_programming_language_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Data Professional Survey",
+			          "ConceptualProperty": "Q5 - Favorite Programming Language.1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Favorite Programming Language": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "data_professional_survey.q1__which_title_best_fits_your_current_role_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Data Professional Survey",
+			          "ConceptualProperty": "Q1 - Which Title Best Fits your Current Role?.1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Job Title": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+
